@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/600.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/jetbrains-mono/400.css";
+
+@theme {
+  --color-ink: #12131A;
+  --color-paper: #F7F6F2;
+  --color-primary: #3B4FE0;
+  --color-accent: #16A394;
+  --color-muted: #6B7280;
+  --color-border: #E5E3DD;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  @apply bg-paper text-ink font-sans;
+}
+
+h1, h2, h3 {
+  @apply font-display;
+}

@@ -1,0 +1,10 @@
+**/venv/
+**/node_modules/
+**/.env
+**/__pycache__/
+**/*.pyc
+**/chroma_data/
+**/.pytest_cache/
+**/dist/
+**/test-results/
+**/playwright-report/
